@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk.Razor">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="BootstrapBlazor" Version="11.1.0" />
+    <PackageReference Include="BootstrapBlazor.Chart" Version="11.0.0" />
+    <PackageReference Include="BootstrapBlazor.FontAwesome" Version="11.0.0" />
+    <PackageReference Include="Microsoft.TypeScript.MSBuild" Version="7.0.1" />
+    <PackageReference Include="Corvus.Text.Json.SourceGenerator" Version="5.8.12">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="Photino.Blazor" Version="4.0.13" />
+    <PackageReference Include="Ulid" Version="1.4.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\RPGSharp.Editor.Plugins\RPGSharp.Editor.Plugins.csproj" />
+    <ProjectReference Include="..\RPGSharp.Engine\RPGSharp.Engine.csproj" />
+  </ItemGroup>
+</Project>

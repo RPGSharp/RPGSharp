@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/RPGSharp.Editor.Plugins/RPGSharp.Editor.Plugins.csproj" />
+    <Project Path="src/RPGSharp.Editor/RPGSharp.Editor.csproj" />
+    <Project Path="src/RPGSharp.Engine/RPGSharp.Engine.csproj" />
+    <Project Path="src/RPGSharp.Repositories/RPGSharp.Repositories.csproj" />
+    <Project Path="src/RPGSharp.Entities/RPGSharp.Entities.csproj" />
+    <Project Path="src/RPGSharp.Bases/RPGSharp.Bases.csproj" />
+    <Project Path="src/RPGSharp.Standards/RPGSharp.Standards.csproj" />
+    <Project Path="src/RPGSharp.Test/RPGSharp.Test.csproj" />
+  </Folder>
+</Solution>
